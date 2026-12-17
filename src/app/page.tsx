@@ -4,7 +4,6 @@ import StatsSection from "@/components/home/StatsSection";
 import AvailableTaxis from "@/components/home/AvailableTaxis";
 import FleetSection from "@/components/home/FleetSection";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
-import TestimonialsSection from "@/components/home/TestimonialsSection";
 import AppDownload from "@/components/home/AppDownload";
 
 export default function Home() {
@@ -16,7 +15,6 @@ export default function Home() {
       {/* <AvailableTaxis /> */}
       {/* <FleetSection /> */}
       <WhyChooseUs />
-      <TestimonialsSection />
       <AppDownload />
     </>
   );
