@@ -13,9 +13,6 @@ const values = [
 ];
 
 const stats = [
-  // { value: "2018", label: "Founded" },
-  { value: "10K+", label: "Happy Customers" },
-  { value: "500+", label: "Professional Drivers" },
   { value: "50+", label: "Cities Covered" },
 ];
 
@@ -53,7 +50,7 @@ export default function AboutContent() {
             </AnimatedSection>
 
             <AnimatedSection direction="right">
-              <div className="grid grid-cols-3 gap-4">
+              <div className="flex justify-center">
                 {stats.map((s, i) => (
                   <motion.div
                     key={s.label}
