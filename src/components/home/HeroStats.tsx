@@ -3,8 +3,6 @@
 import { motion } from "framer-motion";
 
 const stats = [
-  { value: "10K+", label: "Happy Riders" },
-  { value: "500+", label: "Pro Drivers" },
   { value: "50+", label: "UK Cities" },
   { value: "99%", label: "On Time" },
 ];
@@ -13,7 +11,7 @@ export default function HeroStats() {
   return (
     <div className="relative bg-navy/80 backdrop-blur-xl border-t border-white/10">
       <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8 py-5 sm:py-6">
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-8">
+        <div className="grid grid-cols-2 gap-4 sm:gap-8 max-w-md mx-auto">
           {stats.map((s, i) => (
             <motion.div
               key={s.label}

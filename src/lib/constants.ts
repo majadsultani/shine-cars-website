@@ -100,8 +100,6 @@ export const TESTIMONIALS = [
 ];
 
 export const STATS = [
-  { value: "10K+", label: "Happy Customers" },
-  { value: "500+", label: "Professional Drivers" },
   { value: "50+", label: "Cities Covered" },
   { value: "99%", label: "On-Time Rate" },
 ];
